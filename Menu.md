@@ -5,7 +5,7 @@
   
 [GitHub](https://github.com/)
 
-[[my internal link|Menu]]
+[[my internal link|Home]]
 
 PasGras, écriture normale
     Toto code
