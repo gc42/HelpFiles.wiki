@@ -1,6 +1,5 @@
 <!DOCTYPE NETSCAPE-Bookmark-file-1>
 <META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=UTF-8">
-<TITLE>marques-pages pour 42</TITLE>
 <H1>Marque-pages pour 42</H1>
 
 <DD>
